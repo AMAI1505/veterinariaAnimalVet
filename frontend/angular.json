@@ -29,6 +29,9 @@
         },
         "serve": {
           "builder": "@angular/build:dev-server",
+          "options": {
+            "allowedHosts": ["tulsa-closes-major-brother.trycloudflare.com"]
+          },
           "configurations": {
             "production": { "buildTarget": "animalvet-frontend:build:production" },
             "development": { "buildTarget": "animalvet-frontend:build:development", "proxyConfig": "proxy.conf.json" }
