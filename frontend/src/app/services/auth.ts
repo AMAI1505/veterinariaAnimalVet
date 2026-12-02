@@ -5,7 +5,7 @@ import { firstValueFrom } from 'rxjs';
 export interface SessionUser { username: string; name: string; role: string; tipoPersonal: string | null; }
 interface LoginResponse extends SessionUser { token: string; }
 
-const API_BASE_URL = `[https://veterinariaanimalvet.onrender.com](https://veterinariaanimalvet.onrender.com)`;
+const API_BASE_URL = 'https://veterinariaanimalvet.onrender.com';
 
 @Injectable({ providedIn: 'root' })
 export class AuthService {

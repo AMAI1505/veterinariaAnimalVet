@@ -11,7 +11,7 @@ export interface Doctor { id: number; nombreCompleto: string; correo: string; te
 export interface ClinicalContext { cita: { id: number; fechaHora: string; motivo: string; estado: string; mascotaId: number; mascota: string; especie: string; sexo: 'HEMBRA' | 'MACHO' | null; esterilizado: boolean | null; color: string; raza: string; pesoRegistrado: string; tutorId: number; tutor: string; dniTutor: string; telefono: string }; atencion: { pesoKg: number|null; exploracionClinica: string|null; diagnostico: string; tratamiento: string; indicacionesTutor: string|null; proximoControl: string|null }|null; }
 export interface MedicalHistory { id:number; citaFecha:string; fechaAtencion:string|null; diagnostico:string|null; tratamiento:string|null; exploracionClinica:string|null; pesoKg:number|null; indicacionesTutor:string|null; proximoControl:string|null; veterinario:string; motivo:string; estado:string; atencionRegistrada:boolean; }
 
-const API_BASE_URL = `https://veterinariaanimalvet.onrender.com`;
+const API_BASE_URL = 'https://veterinariaanimalvet.onrender.com';
 
 @Injectable({ providedIn: 'root' })
 
